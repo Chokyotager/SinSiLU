@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: SinSiLU
+message: "If you use SinSiLU in your work, please cite this repository."
+type: software
+authors:
+  - given-names: Hilbert
+    family-names: Lam
+repository-code: "https://github.com/Chokyotager/SinSiLU"
+url: "https://github.com/Chokyotager/SinSiLU"
+license: MIT
+date-released: 2026-12-11
